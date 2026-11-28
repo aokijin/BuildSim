@@ -61,7 +61,7 @@ The program uses no third-party Java libraries to compile.
 | Abdon, Alessandra Ashanti M. | Project Liaison | Coordinates team communication, and manages external requirements and submissions. |
 | Alvar, Kaixer Emmanuel Oscar Antonio M. | Codebase Integrator |Manages Git/Github repository workflows and ensures end-to-end system integration. |
 | Dita, Marc Andrei L. | Documentation | Writes the README.md, user guides, code comments, and final project reports and screenshots. |
-| Maldonado, Steve Andrei S. | Systems Architect | Designs the core -bject-oriented structure, data models, CSV file storage logic, and overall system workflow. |
+| Maldonado, Steve Andrei S. | Systems Architect | Designs the core object-oriented structure, data models, CSV file storage logic, and overall system workflow. |
 
 ## OOP Concepts Demonstrated
 
@@ -136,9 +136,9 @@ Optional settings:
 
 List every person who made an actual contribution to the project. Include technical and documentation work, and provide GitHub evidence when available.
 
-| Contributor | Contribution | Evidence (commit, pull request, or files) |
-|---|---|---|
-| Abdon, Alessandra Ashanti M. | [Actual contribution] | [Commit, pull request, or files] |
-| Alvar, Kaixer Emmanuel Oscar Antonio M. | [Actual contribution] | [Commit, pull request, or files] |
-| Dita, Marc Andrei L. | [Actual contribution] | [Commit, pull request, or files] |
-| Maldonado, Steve Andrei S. | [Actual contribution] | [Commit, pull request, or files] |
+| Contributor | Contribution |
+|---|---|
+| Abdon, Alessandra Ashanti M. | Coordinated project milestones, verified functional requirements across tabs, and assisted with workflow testing (`@aokijin`/commits). | 
+| Alvar, Kaixer Emmanuel Oscar Antonio M. | Managed repository integration, resolved merge conflicts, and connected frontend UI components with backend logic (`@alvarKaixer`/commits). | 
+| Dita, Marc Andrei L. | Authored and formatted README.md documented setup/usage instructions, and captured application screenshots (`@andreiii122`/commits). | 
+| Maldonado, Steve Andrei S. | Architected OOP data models, CSV storage persistence, and project/task calculation logic (`@nahoyaa`/commits). | 
