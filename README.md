@@ -1,8 +1,10 @@
-# BuildSim
+# BuildSim: Construction Project Simulator
 
 ## Project Description
 
-BuildSim is a Java desktop application for keeping basic construction project information in one place. It tracks workers, machines, materials, shipments, absences, site problems, task progress, daily notes, schedule changes, and estimated costs. Project data is saved locally in CSV files.
+Construction projects can fall behind schedule or exceed their budgets when deliveries arrive late, workers are absent, equipment fails, or weather interrupts work. Project information is often kept in separate notes and spreadsheets, making it difficult to see how a recorded problem affects planned task dates and estimated costs.
+
+BuildSim is a Java desktop application for organizing construction project records and reviewing schedule and cost changes as project information is updated.
 
 ## Problem Being Addressed
 
@@ -10,35 +12,37 @@ Small construction projects may track schedules, resources, deliveries, and cost
 
 ## Project Objectives
 
-- Organize construction project information in one application.
-- Track workers, machines, materials, shipments, absences, problems, and tasks.
-- Edit material, shipment, and task information, including task progress.
-- Show adjusted task dates after recorded problems.
-- Record optional daily notes about what happened or was accomplished.
-- Summarize estimated material, labor, and machine costs against the project budget.
-- Demonstrate the four fundamental object-oriented programming principles in Java.
+### General Objectives:
+	To develop a Java desktop application that organizes construction project records, tracks task progress, records project problems and daily notes, and presents schedule and cost summaries.
+
+### Specific Objectives
+  1. Allow a user to create or reopen a project with its name, start date, target end date, and budget.
+  2. Record and maintain workers, machines, materials, shipments, absences, problems, and tasks.
+  3. Allow users to edit material details, shipment details and status, task dates, and task progress.
+  4. Recalculate adjusted task dates when a weather, machinery, or shipment-delay problem is recorded, taking task completion into account.
+  5. Provide a daily report with calculated worker attendance, salary, schedule-based completion estimates, recorded problems, and optional user-written notes.
+  6. Summarize material, salary, and machine costs against the project budget and show task timing in a Gantt chart.
+  7. Save project records locally in CSV format and demonstrate Java classes, collections, validation, exception handling, and the four OOP principles.
 
 ## Target Users
 
-- Students learning Java and object-oriented programming.
-- Small construction project managers who need a simple local project tracker.
-
-BuildSim is a course project, not a replacement for professional construction-management or accounting software.
+| **Target User** | **How They Will Use The System** |
+|---|---|
+| Project Managers and Constructors | Enter project records, review task progress, and see how recorded problems affect planned dates and estimated costs. |
+| Site Engineers and Planners | Record delays and review adjusted dates, daily reports, and cost summaries while planning project work. |
+| Students and Instructors | Explore a Java OOP application that models project resources, tasks, problems, reports, and CSV persistence. |
 
 ## Main Features
 
-| Feature | Description |
+| **Feature** | **Description** |
 |---|---|
-| Project management | Create and reopen projects with a name, dates, and budget. |
-| Assistant | Convert a plain-language request into proposed data-entry commands. Commands are added only after the user reviews and confirms them. |
-| Workers and machines | Record workers' daily wages and machines' daily rates. |
-| Materials | Record material quantity, price, and stock; edit existing materials. |
-| Shipments | Record a material, quantity, expected date, and Pending, Delayed, or Delivered status; edit existing shipments. |
-| Absences and problems | Track worker absences and weather, machinery, or shipment-delay problems. |
-| Tasks | Track start and end dates and percentage complete; edit existing tasks. |
-| Daily Report | Review daily schedule information and save an optional note for each date. |
-| Costs | Review estimated material, salary, and machine costs and compare them with the budget. |
-| Gantt Chart | View planned task duration, added delay days, and progress in grayscale. |
+| Project records | Create and reopen a project with dates and a budget. Changes are saved in a project CSV file. |
+| Resource and shipment tracking | Manage workers, machines, materials, and shipments, including shipment status. |
+| Task progress | Add and edit task names, planned dates, and percent complete. |
+| Recorded problems | Add weather, machinery, and shipment-delay problems with a date and days lost. Schedule calculations adjust unfinished tasks. |
+| Cost and Gantt chart | Review estimated material, salary, and machine costs and see planned dates, delay days, and completion on a Gantt chart. |
+| Daily report and notes | Review calculated daily rows and add or update an optional note describing what happened or was accomplished. |
+| Optional AI assistant | Use a Gemini-powered assistant to interpret supported requests for adding records. Users review and confirm proposed commands before they are applied. |
 
 ## Technologies Used
 
@@ -56,19 +60,23 @@ List the actual team members and the work each person is responsible for. Course
 
 | Team member | Role | Responsibilities |
 |---|---|---|
-| Maldonado, Steve Andrei S. | Project lead | [Actual responsibilities] |
-| Alvar, Kaixer Emmanuel Oscar Antonio M. | Lead programmer | [Actual responsibilities] |
-| Dita, Marc Andrei L. | System/design lead | [Actual responsibilities] |
-| Abdon, Alessandra Ashanti M. | Documentation and testing | [Actual responsibilities] |
+| Maldonado, Steve Andrei S. | Systems Architect | [Actual responsibilities] |
+| Alvar, Kaixer Emmanuel Oscar Antonio M. | Codebase Integrator | [Actual responsibilities] |
+| Dita, Marc Andrei L. | Documentation | [Actual responsibilities] |
+| Abdon, Alessandra Ashanti M. | Project Liaison | [Actual responsibilities] |
 
 ## OOP Concepts Demonstrated
 
-| Principle | Example in BuildSim |
+| **OOP Concept** | **How It Will Be Used** |
 |---|---|
-| Encapsulation | Domain data is stored in private fields and accessed through constructors, getters, and controlled methods. Constructors validate values such as names, dates, quantities, and progress. |
-| Inheritance | `Worker`, `Machine`, and `Material` extend `Resource`. `WeatherProblem`, `MachineryProblem`, and `ShipmentDelayProblem` extend `Problem`. Assistant command classes extend `Command`. |
-| Abstraction | Abstract classes `Resource`, `Problem`, and `Command` define shared behavior. Interfaces `CsvRecord` and `Interpreter` define behavior contracts. |
-| Polymorphism | Cost calculation calls `getCost` on different resource types. Saving calls `toCsv` on different `CsvRecord` objects. Problem and command subclasses provide their own behavior. |
+| Classes and Objects | The program models projects, workers, machines, materials, shipments, absences, problems, tasks, and daily notes as Java objects. |
+| Methods | Methods validate data, calculate costs and adjusted dates, save and load CSV records, refresh tables, and handle user actions. |
+| Encapsulation | Model fields are private. Constructors validate values, and getters and specific methods control access to object data. |
+| Inheritance | Worker, Machine, and Material extend the Resource class. WeatherProblem, WorkerAbsence, and MachineryBreakdown extend the Problem class. Assistant command classes extend Command. |
+| Polymorphism | Schedule cost calculations call getCost on Resource objects. Project saving calls methods from CsvRecord objects. Problem and command subclasses provide behavior through overridden methods. |
+| Abstraction | Resource, Problem, and Command are abstract classes. CsvRecord and Interpreter are interfaces that define shared behavior. |
+| Collections and Data Handling | ArrayList collections store project records. CSV files provide local persistence. |
+| Exception Handling | InvalidInputException reports invalid values. Date parsing, number parsing, and file operations are handled so errors can be reported to the user. |
 
 ## Instructions for Running the Program
 
