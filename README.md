@@ -56,14 +56,12 @@ The program uses no third-party Java libraries to compile.
 
 ## Team Members and Roles
 
-List the actual team members and the work each person is responsible for. Course guidelines specify a team of three to four members, subject to instructor direction.
-
 | Team member | Role | Responsibilities |
 |---|---|---|
-| Abdon, Alessandra Ashanti M. | Project Liaison | [Actual responsibilities] |
-| Alvar, Kaixer Emmanuel Oscar Antonio M. | Codebase Integrator | [Actual responsibilities] |
-| Dita, Marc Andrei L. | Documentation | [Actual responsibilities] |
-| Maldonado, Steve Andrei S. | Systems Architect | [Actual responsibilities] |
+| Abdon, Alessandra Ashanti M. | Project Liaison | Coordinates team communication, and manages external requirements and submissions. |
+| Alvar, Kaixer Emmanuel Oscar Antonio M. | Codebase Integrator |Manages Git/Github repository workflows and ensures end-to-end system integration. |
+| Dita, Marc Andrei L. | Documentation | Writes the README.md, user guides, code comments, and final project reports and screenshots. |
+| Maldonado, Steve Andrei S. | Systems Architect | Designs the core -bject-oriented structure, data models, CSV file storage logic, and overall system workflow. |
 
 ## OOP Concepts Demonstrated
 
@@ -110,8 +108,6 @@ Optional settings:
 | `GEMINI_BASE_URL` | Gemini API base URL | `https://generativelanguage.googleapis.com/v1beta` |
 
 ## Sample Screenshots
-
-Add screenshots of the final running application to the `screenshots` folder. Replace these placeholders with the actual image files before submission. Do not include API keys or private project data.
 
 ![Project overview screenshot](<screenshots/Project Overview Tab.png>)
 
