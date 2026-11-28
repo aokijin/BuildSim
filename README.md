@@ -60,10 +60,10 @@ List the actual team members and the work each person is responsible for. Course
 
 | Team member | Role | Responsibilities |
 |---|---|---|
-| Maldonado, Steve Andrei S. | Systems Architect | [Actual responsibilities] |
+| Abdon, Alessandra Ashanti M. | Project Liaison | [Actual responsibilities] |
 | Alvar, Kaixer Emmanuel Oscar Antonio M. | Codebase Integrator | [Actual responsibilities] |
 | Dita, Marc Andrei L. | Documentation | [Actual responsibilities] |
-| Abdon, Alessandra Ashanti M. | Project Liaison | [Actual responsibilities] |
+| Maldonado, Steve Andrei S. | Systems Architect | [Actual responsibilities] |
 
 ## OOP Concepts Demonstrated
 
@@ -142,7 +142,7 @@ List every person who made an actual contribution to the project. Include techni
 
 | Contributor | Contribution | Evidence (commit, pull request, or files) |
 |---|---|---|
-| [Name] | [Actual contribution] | [Commit, pull request, or files] |
-| [Name] | [Actual contribution] | [Commit, pull request, or files] |
-| [Name] | [Actual contribution] | [Commit, pull request, or files] |
-| [Name or remove this row] | [Actual contribution] | [Commit, pull request, or files] |
+| Abdon, Alessandra Ashanti M. | [Actual contribution] | [Commit, pull request, or files] |
+| Alvar, Kaixer Emmanuel Oscar Antonio M. | [Actual contribution] | [Commit, pull request, or files] |
+| Dita, Marc Andrei L. | [Actual contribution] | [Commit, pull request, or files] |
+| Maldonado, Steve Andrei S. | [Actual contribution] | [Commit, pull request, or files] |
