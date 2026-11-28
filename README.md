@@ -113,11 +113,11 @@ Optional settings:
 
 Add screenshots of the final running application to the `screenshots` folder. Replace these placeholders with the actual image files before submission. Do not include API keys or private project data.
 
-![Project overview screenshot](screenshots/project-overview.png)
+![Project overview screenshot](<screenshots/Project Overview Tab.png>)
 
-![Tasks and Gantt chart screenshot](screenshots/tasks-and-gantt.png)
+![Gantt chart screenshot](<screenshots/Gantt Chart Tab.png>)
 
-![Daily report and costs screenshot](screenshots/daily-report-and-costs.png)
+![Daily report and costs screenshot](<screenshots/Daily Reports Tab.png>)
 
 ## Known Limitations
 
