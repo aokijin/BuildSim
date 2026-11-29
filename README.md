@@ -133,9 +133,6 @@ Optional settings:
 - Provide centrally managed AI access through a secure service if shared Assistant access is required.
 
 ## Project Contributors
-
-List every person who made an actual contribution to the project. Include technical and documentation work, and provide GitHub evidence when available.
-
 | Contributor | Contribution |
 |---|---|
 | Abdon, Alessandra Ashanti M. | Coordinated project milestones, verified functional requirements across tabs, and assisted with workflow testing (`@aokijin`/commits). | 
